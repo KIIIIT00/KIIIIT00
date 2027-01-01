@@ -29,8 +29,8 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kiiiit00&" alt="kiiiit00" /></p>
 <!--START_SECTION:lapras-card-->
-<p ><a href="https://lapras.com/public/KIIIIT00" target="_blank" rel="noopener noreferrer"><img alt="KIIIIT00のLAPRASでのスコアは次の通りです: エンジニアリング: 3.4 / 5.0, ビジネス: 2.85 / 5.0, インフルエンス: 2.73 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.4&b=2.85&i=2.73&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
-Last Updated on 12/31/2026, 5:03:42 AM</p>
+<p ><a href="https://lapras.com/public/KIIIIT00" target="_blank" rel="noopener noreferrer"><img alt="KIIIIT00のLAPRASでのスコアは次の通りです: エンジニアリング: 3.41 / 5.0, ビジネス: 2.85 / 5.0, インフルエンス: 2.73 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.41&b=2.85&i=2.73&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
+Last Updated on 1/1/2027, 5:27:35 AM</p>
 <!--END_SECTION:lapras-card-->
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KIIIIT00&theme=github_dark)
